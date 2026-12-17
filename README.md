@@ -2,7 +2,7 @@
 
 Chatbot about video games that runs locally on your machine. It answers greetings and simple questions with its own rules and uses a language model through GPT4All as fallback for everything else, with context from a plain text knowledge base.
 
-This is the second version of Professor Nerd. The first one, built only with NLTK rules, is in [professor-nerd-nltk](https://github.com/Vinicius-gcr/professor-nerd-nltk).
+This is the second version of Professor Nerd. The first one, built only with NLTK rules, is in [video-game-chatbot-nltk](https://github.com/Vinicius-gcr/video-game-chatbot-nltk).
 
 ## Features
 
@@ -22,8 +22,8 @@ This is the second version of Professor Nerd. The first one, built only with NLT
 Clone the repository:
 
 ```bash
-git clone https://github.com/Vinicius-gcr/professor-nerd-gpt4all.git
-cd professor-nerd-gpt4all
+git clone https://github.com/Vinicius-gcr/video-game-chatbot-gpt4all.git
+cd video-game-chatbot-gpt4all
 ```
 
 Install the dependencies:

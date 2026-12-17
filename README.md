@@ -1,54 +1,54 @@
-# Professor Nerd com GPT4All
+# Professor Nerd with GPT4All
 
-Chatbot sobre jogos digitais que roda local no seu computador. Responde com regras próprias para cumprimentos e perguntas simples e usa um modelo de linguagem (GPT4All) como fallback para as demais perguntas, com o contexto de uma base de conhecimento em texto.
+Chatbot about video games that runs locally on your machine. It answers greetings and simple questions with its own rules and uses a language model through GPT4All as fallback for everything else, with context from a plain text knowledge base.
 
-É a segunda versão do Professor Nerd. A primeira, feita só com regras do NLTK, está em [professor-nerd-nltk](https://github.com/Vinicius-gcr/professor-nerd-nltk).
+This is the second version of Professor Nerd. The first one, built only with NLTK rules, is in [professor-nerd-nltk](https://github.com/Vinicius-gcr/professor-nerd-nltk).
 
-## Funcionalidades
+## Features
 
-- Conversa sobre gêneros de jogos (FPS, RPG, MOBA, battle royale), recomendações e comparações, usando a base `base_professor_nerd.txt` como contexto.
-- Geração de texto local com o modelo Mistral 7B Instruct (quantizado Q4_K_M) via GPT4All, sem API paga.
-- Respostas prontas para saudações, pedidos de ajuda e despedidas.
-- Detecta inglês e espanhol por palavras-chave e traduz pergunta e resposta automaticamente.
-- Modo tradução: digite `modo tradução` durante o chat para entrar, e `sair` para voltar.
+- Conversation about game genres (FPS, RPG, MOBA, battle royale), recommendations and comparisons, using `base_professor_nerd.txt` as context.
+- Local text generation with the Mistral 7B Instruct model, Q4_K_M quantized, through GPT4All. No paid API.
+- Ready answers for greetings, requests for help and goodbyes.
+- Detects English and Spanish by keyword and translates the question and the answer automatically.
+- Translation mode: type `modo tradução` during the chat to enter it and `sair` to go back.
 
-## Requisitos
+## Requirements
 
-- Python 3.9 ou superior
-- Aproximadamente 4 GB de RAM (ou mais) e cerca de 4,4 GB de espaço em disco para o modelo
+- Python 3.9 or newer
+- Around 4 GB of RAM or more and about 4.4 GB of free disk space for the model
 
-## Como executar
+## Running it
 
-Clone o repositório:
+Clone the repository:
 
 ```bash
 git clone https://github.com/Vinicius-gcr/professor-nerd-gpt4all.git
 cd professor-nerd-gpt4all
 ```
 
-Instale as dependências:
+Install the dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Baixe o modelo e coloque-o na pasta `models/`:
+Download the model and place it in the folder `models/` with this exact name:
 
 ```
 models/mistral-7b-instruct-v0.1.Q4_K_M.gguf
 ```
 
-O script não baixa o modelo sozinho: se o arquivo não estiver no caminho acima, ele avisa e encerra.
+The script does not download the model. If the file is not in that path it prints a warning and stops.
 
-Depois é só rodar:
+Then start the chat:
 
 ```bash
 python professor_nerd_v2.py
 ```
 
-Durante o chat, digite `sair` para encerrar.
+## Usage
 
-## Uso
+The terminal interface is in Portuguese, so the commands below are the ones the program actually reads.
 
 ```
 Você: me recomenda um jogo para iniciante
@@ -58,11 +58,13 @@ Você: good morning
 Para qual idioma você quer traduzir? Ex: english, es, fr, pt: english
 ```
 
-## Estrutura
+Type `sair` to close the chat.
+
+## Files
 
 ```
-professor_nerd_v2.py         # loop do chat, respostas prontas, tradução e chamada ao GPT4All
-base_professor_nerd.txt      # base de conhecimento usada como contexto
-requirements.txt             # dependências
-models/                      # coloque o arquivo .gguf aqui (fora do controle de versão)
+professor_nerd_v2.py         # chat loop, ready answers, translation and the GPT4All call
+base_professor_nerd.txt      # knowledge base used as context
+requirements.txt             # dependencies
+models/                      # place the .gguf file here, out of version control
 ```

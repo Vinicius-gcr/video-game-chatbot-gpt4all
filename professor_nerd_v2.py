@@ -1,5 +1,5 @@
 from gpt4all import GPT4All
-from deep_translator import GoogleTranslator, MyMemoryTranslator, LingueeTranslator, PonsTranslator
+from deep_translator import GoogleTranslator
 from pathlib import Path
 import sys
 import os

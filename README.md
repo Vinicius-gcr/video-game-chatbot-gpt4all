@@ -1,8 +1,8 @@
-# Professor Nerd v2 — Chatbot de jogos com GPT4All
+# Professor Nerd com GPT4All
 
 Chatbot sobre jogos digitais que roda local no seu computador. Responde com regras próprias para cumprimentos e perguntas simples e usa um modelo de linguagem (GPT4All) como fallback para as demais perguntas, com o contexto de uma base de conhecimento em texto.
 
-É a segunda versão do Professor Nerd. A primeira, feita só com regras do NLTK, está em [Professor-Nerd---Chatbot-de-Jogos](https://github.com/Vinicius-gcr/Professor-Nerd---Chatbot-de-Jogos).
+É a segunda versão do Professor Nerd. A primeira, feita só com regras do NLTK, está em [professor-nerd-nltk](https://github.com/Vinicius-gcr/professor-nerd-nltk).
 
 ## Funcionalidades
 
@@ -22,8 +22,8 @@ Chatbot sobre jogos digitais que roda local no seu computador. Responde com regr
 Clone o repositório:
 
 ```bash
-git clone https://github.com/Vinicius-gcr/Professor-Nerd-AI-Gaming-Chatbot-GPT4All.git
-cd Professor-Nerd-AI-Gaming-Chatbot-GPT4All
+git clone https://github.com/Vinicius-gcr/professor-nerd-gpt4all.git
+cd professor-nerd-gpt4all
 ```
 
 Instale as dependências:
